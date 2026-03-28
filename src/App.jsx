@@ -23,11 +23,11 @@ export default function App() {
     const data = { name, country, state };
 
     try {
-      const res = await axios.post(`${BASE_URL}/insertdata`, data);
-      console.log(res);
       setname("");
       setcountry("");
       setstate("");
+      const res = await axios.post(`${BASE_URL}/insertdata`, data);
+      console.log(res);
     } catch (err) {
       console.log(err);
     }
