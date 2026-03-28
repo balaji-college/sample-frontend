@@ -1,0 +1,48 @@
+.main{
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(78, 76, 89, 0.578);
+}
+
+.form-container{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: auto;
+  height: auto;
+  padding: 100px;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 10px;
+  background-color: rgba(65, 70, 73, 0.815);
+}
+.regisform{
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+}
+.form-container h1{
+  color: white;
+  align-self: center;
+}
+.regisform input{
+    margin-bottom: 10px;
+    height: 10px;
+    width: 300px;
+    font-size:large;
+    padding: 10px;
+    border-radius: 5px;
+    border-color: aqua;
+}
+
+.regisform button{
+  width: 250px;
+  height: 25px;
+  border-radius: 5px;
+  border: aqua;
+  align-self: center;
+  margin-top: 15px;
+}
